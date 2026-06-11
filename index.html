@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html >
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Singers</title>
+</head>
+<body>
+    <center><h1>My favorite Egyptian singers</h1>
+
+    <p>I love rap songs and rap seen in egypt</p>
+</center>
+    <marquee>
+        <h1>
+           <span>i like songs</span>
+           <span>i like rap</span>
+           <span>i like Wegz</span>
+           <span>i like marwan mousa</span>
+           <span>i like Afrotto</span>
+        </h1>
+    </marquee>
+    <hr>
+    <ol>
+        <li>
+            <img src="wegz.jpeg" width="400"></img>
+            <p><big>real.</big> How Wegz have this pretty voice <strike>Is this a magic??</strike></p>
+                        <p><a href="https://open.spotify.com/artist/4BKC2HOGEqtYz2Xbgp9N1q?si=9e47ded67b66441e" target="_blank">Hear Wegz now on spotify</a></p>
+
+            <p>
+                rate Wegz: 
+                <input type="number" id="rating1" placeholder="rate this singer" min="1" max="5" value="1" onchange="newRating();"></input>
+            </p>
+        </li>
+        <li>
+            <img src="marwan.jpeg" width="400"></img>
+            <p>
+                <tt>Marwan Mousa is a talented Egyptian rapper.</tt>
+                
+            </p>
+            <p>
+                this rapper will be remembered in history textbooks. what would a rapper search if rappers could search?
+            </p>
+                        <p><a href="https://open.spotify.com/artist/2BBnFUgIaLHqoRYPfshoPb?si=1313b97addc44287" target="_blank">Hear marwan mousa now on spotify</a></p>
+
+            <p>
+                rate this rapper: 
+                <input type="number" id="rating2" placeholder="rate this rapper" min="1" max="5" value="1" onchange="newRating();"></input>
+            </p>
+        </li>
+        <li>
+            <img src="afrotto.jpeg" width="400"></img>
+            <details>
+                <summary><mark>Afrotto is the king here👑</mark></summary>
+                <ul>
+                    <li>this rapper is named Afrotto and his real name is ahmed</li>
+                    <li>often describes as the king of Egyptian rap seen</li>
+                </ul>
+            <p><a href="https://open.spotify.com/artist/7yBuSjd5Z3w7acodk51evR?si=dbfc75ee4b924d6b" target="_blank">Hear affrotto now on spotify</a></p>
+            </details>
+            <p>
+                rate this rapper: 
+                <input type="number" id="rating3" placeholder="rate this rapper" min="1" max="5" value="1" onchange="newRating();"></input>
+            </p>
+        </li>
+    </ol>
+
+
+    <p id="totalRating">total rating: 3/15</p>
+    <meter id="meter" min="3" max="15" low="5" high="11" optimum="12" value="3" width="30px"></meter>
+    <script>
+        function newRating() {
+            var rating1 = parseInt(document.getElementById("rating1").value);
+            var rating2 = parseInt(document.getElementById("rating2").value);
+            var rating3 = parseInt(document.getElementById("rating3").value);
+            var total = rating1 + rating2 + rating3;
+            document.getElementById("meter").value = total;
+            document.getElementById("totalRating").innerText = "total rating: " + total + "/15";
+        }
+    </script>
+</body>
+</html>
